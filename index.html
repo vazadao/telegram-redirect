@@ -17,9 +17,14 @@
     s.parentNode.insertBefore(t,s)}(window, document,'script',
     'https://connect.facebook.net/en_US/fbevents.js');
 
-    fbq('init', '993408080201669');
+    fbq('init', '1181977067582807');
     fbq('track', 'PageView');
     </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1181977067582807&ev=PageView&noscript=1"
+        alt="">
+    </noscript>
 
     <style>
         * {
@@ -32,7 +37,7 @@
             background: #111111;
             color: white;
             font-family: Arial, sans-serif;
-            height: 100vh;
+            min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -71,8 +76,8 @@
 
         <a class="botao"
            href="https://t.me/obskurosnovinhas_bot"
-           onclick="fbq('trackCustom', 'TelegramClick')">
-            ACESSE AQUI 🔞
+           onclick="if(typeof fbq === 'function') fbq('trackCustom', 'TelegramClick')">
+            ACESSE AQUI
         </a>
     </div>
 </body>
